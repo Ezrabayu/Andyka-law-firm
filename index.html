@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Andyka AndLan Tama Lawfirm</title>
+    <link rel="icon" type="image/png" href="img/logo-andika.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* =============================
+           COLOR OVERRIDE SYSTEM
+           (NO STRUCTURE CHANGED)
+        ============================== */
+      :root {
+        --bg-main: #faf6f3;
+        --heading: #3a2e2a;
+        --text-body: #8a7f79;
+        --accent: #d4a373;
+        --secondary: #eadad3;
+      }
+
+      body {
+        background: var(--bg-main);
+        color: var(--text-body);
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6,
+      p {
+        color: var(--heading);
+      }
+
+      /* HERO */
+      .gradient-bg {
+        background: linear-gradient(135deg, #faf6f3 0%, #eadad3 100%);
+      }
+
+      /* NAVBAR */
+      /* nav {
+        background: transparent !important;
+      } */
+
+      nav span,
+      nav a {
+        color: white !important;
+      }
+      nav a.bg-gray-600 {
+        background: var(--accent) !important;
+        color: #fff !important;
+      }
+
+      /* TEXT COLORS */
+      .text-gray-800,
+      .text-gray-700,
+      .text-gray-600,
+      .text-gray-400 {
+        color: var(--text-body) !important;
+      }
+
+      /* BACKGROUNDS */
+      .bg-white {
+        background-color: var(--bg-main) !important;
+      }
+
+      .bg-gray-50 {
+        background-color: var(--secondary) !important;
+      }
+
+      .bg-gray-600 {
+        background-color: var(--accent) !important;
+      }
+
+      .bg-gray-900 {
+        background-color: #3a2e2a !important;
+      }
+
+      /* DIVIDER */
+      .w-20.h-1 {
+        background-color: var(--accent) !important;
+      }
+
+      /* ICON COLORS */
+      .text-indigo-600,
+      .text-blue-600,
+      .text-blue-500,
+      .text-blue-400,
+      .text-purple-600,
+      .text-yellow-600,
+      .text-red-600 {
+        color: var(--accent) !important;
+      }
+
+      /* SKILL BAR */
+      .skill-bar {
+        height: 10px;
+        background-color: var(--secondary);
+        border-radius: 5px;
+      }
+
+      .skill-progress {
+        height: 100%;
+        border-radius: 5px;
+        background: linear-gradient(90deg, #d8b4a6 0%, #3a2e2a 100%);
+      }
+
+      /* TIMELINE */
+      .timeline-item:not(:last-child)::after {
+        background: var(--accent);
+      }
+
+      /* FOOTER TEXT */
+      footer,
+      footer p,
+      footer span,
+      footer a {
+        color: #faf6f3 !important;
+      }
+    </style>
+  </head>
+
+  <body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav
+      id="navbar"
+      class="fixed top-0 left-0 w-full z-20 transition-all duration-300"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <!-- Logo + Title -->
+          <div class="flex items-center space-x-3">
+            <img
+              src="img/logo-andika.png"
+              class="h-12 md:h-14 w-auto object-contain"
+            />
+            <span class="text-lg md:text-xl font-semibold text-white">
+              Andyka AndLan Tama Lawfirm
+            </span>
+          </div>
+          <div class="hidden md:flex items-center space-x-8">
+            <a href="#home" class="text-[#fff] hover:text-gray-400 font-medium"
+              >Home</a
+            >
+            <a href="#about" class="text-[#fff] hover:text-gray-400 transition"
+              >About</a
+            >
+            <a
+              href="#practicearea"
+              class="text-[#fff] hover:text-gray-400 transition"
+              >Practice Area</a
+            >
+            <a
+              href="#caseexperience"
+              class="text-[#fff] hover:text-gray-400 transition"
+              >Case Experience</a
+            >
+            <a href="#team" class="text-[#fff] hover:text-gray-400 transition"
+              >Our Team</a
+            >
+            <a
+              href="#contact"
+              class="bg-gray-600 text-white px-4 py-2 rounded-md hover:text-gray-400 transition"
+              >Contact</a
+            >
+          </div>
+          <div class="md:hidden flex items-center">
+            <button id="menuBtn" class="text-gray-600 hover:text-gray-400">
+              <i class="fas fa-bars text-xl"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="mobileMenu" class="hidden md:hidden bg-white shadow-lg">
+        <div class="px-2 pt-2 pb-3 space-y-1">
+          <a
+            href="#home"
+            class="block px-3 py-2 rounded-md text-base font-medium text-gray-600"
+            >Home</a
+          >
+          <a
+            href="#about"
+            class="block px-3 py-2 rounded-md text-base font-medium text-gray-600"
+            >About</a
+          >
+          <a
+            href="#practicearea"
+            class="block px-3 py-2 rounded-md text-base font-medium text-gray-600"
+            >Practice Area</a
+          >
+          <a
+            href="#caseexperience"
+            class="block px-3 py-2 rounded-md text-base font-medium text-gray-600"
+            >Case Experience</a
+          >
+          <a
+            href="#team"
+            class="block px-3 py-2 rounded-md text-base font-medium text-gray-600"
+            >Our Team</a
+          >
+          <a
+            href="#contact"
+            class="block px-3 py-2 rounded-md text-base font-medium text-white bg-gray-600"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <section
+      id="home"
+      class="relative h-screen flex items-center justify-center text-center pt-24"
+    >
+      <!-- Overlay -->
+      <div class="absolute inset-0 bg-[#1E3A5F]/85"></div>
+
+      <!-- Content -->
+      <div class="relative z-10 text-white px-6 max-w-3xl">
+        <h1
+          class="text-4xl md:text-6xl font-[Playfair_Display] font-semibold mb-6 leading-tight text-white"
+        >
+          Protecting What You Value Most
+        </h1>
+
+        <!-- Subtitle -->
+        <div class="flex items-center justify-center gap-4 mb-6">
+          <span class="w-10 h-[2px] bg-[#D4A373]"></span>
+          <p class="tracking-wide text-sm md:text-base text-white">
+            Divorce • Family Law • Company Law
+          </p>
+          <span class="w-10 h-[2px] bg-[#D4A373]"></span>
+        </div>
+
+        <!-- Button -->
+        <a
+          href="#contact"
+          class="inline-block bg-[#D4A373] text-white px-8 py-3 text-sm font-semibold tracking-wide hover:opacity-90 transition"
+        >
+          REQUEST A FREE CONSULTATION
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section
+      id="about"
+      class="py-24 relative overflow-hidden"
+      style="
+        background-image: url(&quot;img/106183.jpg&quot;);
+        background-size: cover;
+        background-position: center;
+      "
+    >
+      <!-- soft overlay -->
+      <div class="absolute inset-0 bg-white/70"></div>
+
+      <!-- texture -->
+      <div
+        class="absolute inset-0 bg-[radial-gradient(#00000008_1px,transparent_1px)] [background-size:20px_20px]"
+      ></div>
+
+      <div class="relative max-w-7xl mx-auto px-6 w-full">
+        <!-- TITLE -->
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold mb-3">
+            Welcome to Andyka AndLan Tama Lawfirm
+          </h2>
+          <div class="w-20 h-1 bg-gray-600 mx-auto"></div>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-16">
+          <!-- IMAGE -->
+          <div class="flex justify-center">
+            <img
+              src="img/IMG_0706.jpg"
+              alt="Lawyer"
+              class="w-full max-w-sm drop-shadow-2xl"
+            />
+          </div>
+
+          <!-- TEXT -->
+          <div>
+            <h3 class="text-3xl font-bold mb-3">
+              Professional Legal Services Built on Integrity, Experience, and
+              Trust
+            </h3>
+
+            <p class="text-[#8A7F79] text-lg mb-5">
+              Andyka AndLan Tama & Partners Law Firm, established in 2015, is
+              committed to providing professional legal services for individuals
+              and corporations. Our team consists of highly qualified legal
+              practitioners with expertise in business law.
+            </p>
+
+            <p class="text-[#8A7F79] text-lg">
+              We specialize in both litigation and non-litigation matters,
+              offering legal representation, consultation, and strategic advice
+              to help clients resolve complex legal issues while minimizing risk
+              and ensuring the best possible outcomes.
+            </p>
+
+            <p
+              style="font-family: &quot;Playfair Display&quot;, serif"
+              class="mt-8 text-2xl font-semibold text-[#3A2E2A] italic tracking-wide"
+            >
+              Andyka AndLan Tama
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="practicearea" class="py-24 bg-[#1E3A5F]">
+      <div class="max-w-7xl mx-auto px-6">
+        <!-- TITLE -->
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-serif font-semibold text-white">
+            Practice Area
+          </h2>
+          <div class="w-16 h-[2px] bg-[#D4A373] mx-auto mt-4"></div>
+        </div>
+
+        <!-- GRID -->
+        <div
+          class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 text-center"
+        >
+          <!-- ITEM -->
+          <div
+            class="p-6 border border-[#2F4A6D] rounded-xl bg-[#2A4466] hover:bg-[#D4A373] group transition"
+          >
+            <i
+              class="fas fa-gavel text-3xl text-white mb-3 group-hover:text-[#1E3A5F]"
+            ></i>
+            <p class="text-sm text-white group-hover:text-[#1E3A5F]">
+              Criminal Law
+            </p>
+          </div>
+
+          <!-- ITEM -->
+          <div
+            class="p-6 border border-[#2F4A6D] rounded-xl bg-[#2A4466] hover:bg-[#D4A373] group transition"
+          >
+            <i
+              class="fas fa-briefcase text-3xl text-white mb-3 group-hover:text-[#1E3A5F]"
+            ></i>
+            <p class="text-sm text-white group-hover:text-[#1E3A5F]">
+              Business Law
+            </p>
+          </div>
+
+          <!-- ITEM -->
+          <div
+            class="p-6 border border-[#2F4A6D] rounded-xl bg-[#2A4466] hover:bg-[#D4A373] group transition"
+          >
+            <i
+              class="fas fa-file-contract text-3xl text-white mb-3 group-hover:text-[#1E3A5F]"
+            ></i>
+            <p class="text-sm text-white group-hover:text-[#1E3A5F]">
+              Civil Law
+            </p>
+          </div>
+
+          <!-- ITEM -->
+          <div
+            class="p-6 border border-[#2F4A6D] rounded-xl bg-[#2A4466] hover:bg-[#D4A373] group transition"
+          >
+            <i
+              class="fas fa-users text-3xl text-white mb-3 group-hover:text-[#1E3A5F]"
+            ></i>
+            <p class="text-sm text-white group-hover:text-[#1E3A5F]">
+              Family Law
+            </p>
+          </div>
+
+          <!-- ITEM -->
+          <div
+            class="p-6 border border-[#2F4A6D] rounded-xl bg-[#2A4466] hover:bg-[#D4A373] group transition"
+          >
+            <i
+              class="fas fa-building text-3xl text-white mb-3 group-hover:text-[#1E3A5F]"
+            ></i>
+            <p class="text-sm text-white group-hover:text-[#1E3A5F]">
+              Corporate Law
+            </p>
+          </div>
+
+          <!-- ROW 2 -->
+
+          <div
+            class="p-6 border border-[#2F4A6D] rounded-xl bg-[#2A4466] hover:bg-[#D4A373] group transition"
+          >
+            <i
+              class="fas fa-house text-3xl text-white mb-3 group-hover:text-[#1E3A5F]"
+            ></i>
+            <p class="text-sm text-white group-hover:text-[#1E3A5F]">
+              Non-Marital Property
+            </p>
+          </div>
+
+          <div
+            class="p-6 border border-[#2F4A6D] rounded-xl bg-[#2A4466] hover:bg-[#D4A373] group transition"
+          >
+            <i
+              class="fas fa-baby text-3xl text-white mb-3 group-hover:text-[#1E3A5F]"
+            ></i>
+            <p class="text-sm text-white group-hover:text-[#1E3A5F]">
+              Child Support
+            </p>
+          </div>
+
+          <div
+            class="p-6 border border-[#2F4A6D] rounded-xl bg-[#2A4466] hover:bg-[#D4A373] group transition"
+          >
+            <i
+              class="fas fa-user text-3xl text-white mb-3 group-hover:text-[#1E3A5F]"
+            ></i>
+            <p class="text-sm text-white group-hover:text-[#1E3A5F]">
+              Paternity
+            </p>
+          </div>
+
+          <div
+            class="p-6 border border-[#2F4A6D] rounded-xl bg-[#2A4466] hover:bg-[#D4A373] group transition"
+          >
+            <i
+              class="fas fa-scale-balanced text-3xl text-white mb-3 group-hover:text-[#1E3A5F]"
+            ></i>
+            <p class="text-sm text-white group-hover:text-[#1E3A5F]">
+              Collaborative Law
+            </p>
+          </div>
+
+          <div
+            class="p-6 border border-[#2F4A6D] rounded-xl bg-[#2A4466] hover:bg-[#D4A373] group transition"
+          >
+            <i
+              class="fas fa-children text-3xl text-white mb-3 group-hover:text-[#1E3A5F]"
+            ></i>
+            <p class="text-sm text-white group-hover:text-[#1E3A5F]">
+              Child Custody & Visitation
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="caseexperience" class="py-24 bg-[#FAF6F3]">
+      <div class="max-w-7xl mx-auto px-6 w-full">
+        <!-- TITLE -->
+        <div class="text-center mb-20">
+          <h2
+            class="text-4xl md:text-5xl font-serif font-semibold text-[#3A2E2A] mb-3 tracking-tight"
+          >
+            Case Experience
+          </h2>
+          <div class="w-16 h-[2px] bg-[#D4A373] mx-auto mb-4"></div>
+          <p class="text-[#8A7F79] text-lg max-w-xl mx-auto">
+            Our track record in handling complex legal cases and corporate
+            matters.
+          </p>
+        </div>
+
+        <!-- GRID -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- CARD -->
+          <div
+            class="bg-white rounded-3xl p-7 shadow-sm border border-[#EADAD3] transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+          >
+            <h3 class="font-serif text-xl text-[#3A2E2A] mb-3">
+              Civil Case – Appeal & Cassation
+            </h3>
+            <p class="text-sm text-[#6B5E57] leading-relaxed">
+              Case Number: 166/Pdt.G/2018/PN.Jkt.Utr. Representing PT. Koperasi
+              Pegawai Maritim (KOPEGMAR) Tanjung Priok. Successfully won at
+              Appeal (No. 630/PDT/2019/PT DKI) and Cassation (No. 3375
+              K/Pdt/2020).
+            </p>
+          </div>
+
+          <!-- CARD -->
+          <div
+            class="bg-white rounded-3xl p-7 shadow-sm border border-[#EADAD3] transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+          >
+            <h3 class="font-serif text-xl text-[#3A2E2A] mb-3">
+              Judicial Review (PK) – Supreme Court
+            </h3>
+            <p class="text-sm text-[#6B5E57] leading-relaxed">
+              Case Number: 740 K/Pid.Sus-LH/2017. Representing PT. Pelabuhan
+              Indonesia II (PELINDO) Branch Panjang, Lampung.
+            </p>
+          </div>
+
+          <!-- CARD -->
+          <div
+            class="bg-white rounded-3xl p-7 shadow-sm border border-[#EADAD3] transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+          >
+            <h3 class="font-serif text-xl text-[#3A2E2A] mb-3">
+              Litigation & Non-Litigation Services
+            </h3>
+            <p class="text-sm text-[#6B5E57] leading-relaxed">
+              Legal handling for PT. Intan Sengkunyit Palembang covering both
+              litigation and non-litigation matters.
+            </p>
+          </div>
+
+          <!-- CARD -->
+          <div
+            class="bg-white rounded-3xl p-7 shadow-sm border border-[#EADAD3] transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+          >
+            <h3 class="font-serif text-xl text-[#3A2E2A] mb-3">
+              Legal Advisory – PELINDO Lampung
+            </h3>
+            <p class="text-sm text-[#6B5E57] leading-relaxed">
+              Non-litigation services and legal analysis for PT. Pelabuhan
+              Indonesia II (PELINDO) Branch Panjang, Bandar Lampung.
+            </p>
+          </div>
+
+          <!-- CARD -->
+          <div
+            class="bg-white rounded-3xl p-7 shadow-sm border border-[#EADAD3] transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+          >
+            <h3 class="font-serif text-xl text-[#3A2E2A] mb-3">
+              Legal Advisory – PELINDO Palembang
+            </h3>
+            <p class="text-sm text-[#6B5E57] leading-relaxed">
+              Legal advisory and non-litigation services for PT. Pelabuhan
+              Indonesia II (PELINDO) Branch Boom Baru, Palembang.
+            </p>
+          </div>
+
+          <!-- CARD -->
+          <div
+            class="bg-white rounded-3xl p-7 shadow-sm border border-[#EADAD3] transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+          >
+            <h3 class="font-serif text-xl text-[#3A2E2A] mb-3">
+              General Legal Cases
+            </h3>
+            <p class="text-sm text-[#6B5E57] leading-relaxed">
+              Handling various legal matters including criminal law (general &
+              special), civil cases, administrative law (PTUN), and industrial
+              relations disputes (PHI).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!- Contact Section -->
+    <section id="contact" class="py-24 bg-[#1E3A5F] overflow-hidden">
+      <!-- soft background accent -->
+      <div
+        class="absolute -top-32 -right-32 w-[500px] h-[500px] bg-[#2F4A6D] rounded-full blur-3xl opacity-40"
+      ></div>
+      <div
+        class="absolute -bottom-32 -left-32 w-[500px] h-[500px] bg-[#3E5C76] rounded-full blur-3xl opacity-30"
+      ></div>
+
+      <div class="relative max-w-4xl mx-auto px-6 text-center">
+        <!-- TITLE -->
+        <h2
+          class="text-4xl md:text-5xl font-serif font-semibold text-white mb-6"
+        >
+          Get Professional Legal Assistance
+        </h2>
+
+        <p class="text-gray-200 text-lg mb-14 max-w-2xl mx-auto">
+          For legal consultation, case handling, and professional legal
+          services, please contact us through WhatsApp or Instagram. Our team is
+          ready to provide reliable and strategic legal solutions tailored to
+          your needs.
+        </p>
+
+        <!-- ACTION BUTTONS -->
+        <div class="flex flex-col sm:flex-row justify-center gap-6">
+          <!-- WHATSAPP -->
+          <a
+            href="https://wa.me/6281272001400"
+            target="_blank"
+            class="inline-flex items-center justify-center gap-3 bg-[#25D366] text-white px-10 py-4 rounded-full text-lg shadow-lg hover:shadow-xl hover:scale-105 transition"
+          >
+            <i class="fab fa-whatsapp text-2xl"></i>
+            Chat via WhatsApp
+          </a>
+
+          <!-- INSTAGRAM -->
+          <a
+            href="https://www.instagram.com/advokat_dyka?igsh=YTlkZDZraXppazl2"
+            target="_blank"
+            class="inline-flex items-center justify-center gap-3 bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af] text-white px-10 py-4 rounded-full text-lg shadow-lg hover:opacity-90 hover:scale-105 transition"
+          >
+            <i class="fab fa-instagram text-2xl"></i>
+            DM on Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="py-24 bg-[#FAF6F3] overflow-hidden">
+      <div class="max-w-6xl mx-auto px-6">
+        <!-- TITLE -->
+        <div class="text-center mb-16">
+          <h2
+            class="text-4xl md:text-5xl font-serif font-semibold text-[#3A2E2A] mb-4"
+          >
+            Our Team
+          </h2>
+          <p class="text-[#8A7F79] text-lg max-w-xl mx-auto">
+            Meet our professional legal team with expertise across various
+            fields of law.
+          </p>
+          <div class="w-16 h-[2px] bg-[#D4A373] mx-auto mt-4"></div>
+        </div>
+
+        <!-- SLIDER -->
+        <div class="relative overflow-hidden">
+          <div id="slider" class="flex transition-all duration-700 ease-in-out">
+            <!-- SLIDE 1 -->
+            <div
+              class="min-w-full flex items-center gap-10 justify-center text-left"
+            >
+              <img
+                src="img/IMG_0706.jpg"
+                class="w-40 h-40 object-cover rounded-xl shadow-md"
+              />
+
+              <div>
+                <h3 class="text-xl font-semibold text-[#3A2E2A]">
+                  ANDYKA ANDLAN TAMA, S.H., M.H.
+                </h3>
+                <p class="text-[#8A7F79] mt-2 max-w-md">
+                  Criminal & Business Law Consultant with strong experience in
+                  litigation and corporate legal matters.
+                </p>
+              </div>
+            </div>
+
+            <!-- SLIDE 2 -->
+            <div
+              class="min-w-full flex items-center gap-10 justify-center text-left"
+            >
+              <img
+                src="img/IMG_0706.jpg"
+                class="w-40 h-40 object-cover rounded-xl shadow-md"
+              />
+
+              <div>
+                <h3 class="text-xl font-semibold text-[#3A2E2A]">
+                  DR. YULI ASMARA TRIPUTRA, S.H., M.H.
+                </h3>
+                <p class="text-[#8A7F79] mt-2 max-w-md">
+                  Civil Law Consultant & Academic with expertise in legal theory
+                  and professional advisory.
+                </p>
+              </div>
+            </div>
+            <!-- MASKLARA -->
+            <div
+              class="min-w-full flex items-center gap-10 justify-center text-left"
+            >
+              <img
+                src="img/IMG_0706.jpg"
+                class="w-40 h-40 object-cover rounded-xl shadow-md"
+              />
+              <div>
+                <h3 class="text-xl font-semibold text-[#3A2E2A]">
+                  MASKLARA BELO PUTRO, S.H.
+                </h3>
+                <p class="text-[#8A7F79] mt-2 max-w-md">
+                  Criminal & Administrative Law Consultant with experience in
+                  handling public law and government-related legal matters.
+                </p>
+              </div>
+            </div>
+
+            <!-- REDHO -->
+            <div
+              class="min-w-full flex items-center gap-10 justify-center text-left"
+            >
+              <img
+                src="img/IMG_0706.jpg"
+                class="w-40 h-40 object-cover rounded-xl shadow-md"
+              />
+              <div>
+                <h3 class="text-xl font-semibold text-[#3A2E2A]">
+                  REDHO JUNAIDI, S.H., M.H.
+                </h3>
+                <p class="text-[#8A7F79] mt-2 max-w-md">
+                  Criminal Procedure Consultant & Academic with extensive
+                  knowledge in litigation processes and legal education.
+                </p>
+              </div>
+            </div>
+
+            <!-- AL KOSIM -->
+            <div
+              class="min-w-full flex items-center gap-10 justify-center text-left"
+            >
+              <img
+                src="img/IMG_0706.jpg"
+                class="w-40 h-40 object-cover rounded-xl shadow-md"
+              />
+              <div>
+                <h3 class="text-xl font-semibold text-[#3A2E2A]">
+                  AL KOSIM, S.H.
+                </h3>
+                <p class="text-[#8A7F79] mt-2 max-w-md">
+                  Industrial Relations Law Consultant specializing in labor
+                  disputes, employment law, and corporate workforce matters.
+                </p>
+              </div>
+            </div>
+
+            <!-- RIZKY -->
+            <div
+              class="min-w-full flex items-center gap-10 justify-center text-left"
+            >
+              <img
+                src="img/IMG_0706.jpg"
+                class="w-40 h-40 object-cover rounded-xl shadow-md"
+              />
+              <div>
+                <h3 class="text-xl font-semibold text-[#3A2E2A]">
+                  RIZKY AMALIA UTAMI, S.H.
+                </h3>
+                <p class="text-[#8A7F79] mt-2 max-w-md">
+                  Divorce Law Consultant focusing on family law cases, providing
+                  legal assistance with professionalism and sensitivity.
+                </p>
+              </div>
+            </div>
+
+            <!-- ANANDA -->
+            <div
+              class="min-w-full flex items-center gap-10 justify-center text-left"
+            >
+              <img
+                src="img/IMG_0706.jpg"
+                class="w-40 h-40 object-cover rounded-xl shadow-md"
+              />
+              <div>
+                <h3 class="text-xl font-semibold text-[#3A2E2A]">
+                  ANANDA KUSFITRIANTO W, S.H.
+                </h3>
+                <p class="text-[#8A7F79] mt-2 max-w-md">
+                  Criminal Law Consultant & Mediator experienced in dispute
+                  resolution and legal negotiation processes.
+                </p>
+              </div>
+            </div>
+
+            <!-- YOGI -->
+            <div
+              class="min-w-full flex items-center gap-10 justify-center text-left"
+            >
+              <img
+                src="img/IMG_0706.jpg"
+                class="w-40 h-40 object-cover rounded-xl shadow-md"
+              />
+              <div>
+                <h3 class="text-xl font-semibold text-[#3A2E2A]">
+                  YOGI JUNIARDI, S.H.
+                </h3>
+                <p class="text-[#8A7F79] mt-2 max-w-md">
+                  Junior Advocate & Staff supporting legal operations and
+                  assisting in case preparation and documentation.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- NAV BUTTON -->
+          <button
+            onclick="prevSlide()"
+            class="absolute left-4 top-1/2 -translate-y-1/2 bg-[#D4A373] text-white px-3 py-2 rounded-full"
+          >
+            ←
+          </button>
+
+          <button
+            onclick="nextSlide()"
+            class="absolute right-4 top-1/2 -translate-y-1/2 bg-[#D4A373] text-white px-3 py-2 rounded-full"
+          >
+            →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1E3A5F] text-white py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- TOP -->
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <!-- BRAND -->
+          <div class="mb-6 md:mb-0 text-center md:text-left">
+            <span class="text-xl font-semibold">
+              Andyka AndLan Tama & Partners
+            </span>
+            <p class="text-gray-300 mt-2 text-sm">
+              Professional Legal Services
+            </p>
+          </div>
+
+          <!-- SOCIAL -->
+          <div class="flex space-x-6 text-lg">
+            <a
+              href="https://wa.me/6281272001400"
+              class="text-gray-300 hover:text-[#D4A373] transition"
+            >
+              <i class="fab fa-whatsapp"></i>
+            </a>
+            <a
+              href="https://www.instagram.com/advokat_dyka?igsh=YTlkZDZraXppazl2"
+              class="text-gray-300 hover:text-[#D4A373] transition"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- BOTTOM -->
+        <div
+          class="border-t border-[#2F4A6D] mt-8 pt-8 flex flex-col md:flex-row justify-between items-center"
+        >
+          <p class="text-gray-300 text-sm mb-4 md:mb-0">
+            © 2026 Andyka AndLan Tama & Partners. All rights reserved.
+          </p>
+
+          <!-- OPTIONAL MENU -->
+          <!--
+      <div class="flex space-x-6 text-sm">
+        <a href="#" class="text-gray-300 hover:text-white transition">Privacy Policy</a>
+        <a href="#" class="text-gray-300 hover:text-white transition">Terms of Service</a>
+      </div>
+      -->
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+
+          mobileMenu.classList.add("hidden");
+
+          document.querySelector(this.getAttribute("href")).scrollIntoView({
+            behavior: "smooth",
+          });
+        });
+      });
+
+      // Add shadow to navbar on scroll
+      const nav = document.getElementById("navbar");
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          nav.classList.add("bg-[#1E3A5F]", "backdrop-blur-md", "shadow-md");
+        } else {
+          nav.classList.remove("bg-[#1E3A5F]", "backdrop-blur-md", "shadow-md");
+        }
+      });
+
+      let currentIndex = 0;
+      const slider = document.getElementById("slider");
+      const totalSlides = slider.children.length;
+
+      function updateSlide() {
+        slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+      }
+
+      function nextSlide() {
+        currentIndex = (currentIndex + 1) % totalSlides;
+        updateSlide();
+      }
+
+      function prevSlide() {
+        currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+        updateSlide();
+      }
+
+      // AUTO SLIDE
+      setInterval(nextSlide, 4000);
+    </script>
+  </body>
+</html>
